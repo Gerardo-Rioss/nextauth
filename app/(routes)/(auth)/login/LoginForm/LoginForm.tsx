@@ -11,6 +11,7 @@ import {
     FormControl,
     FormField,
     FormItem,
+    FormLabel,
     FormMessage,
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
@@ -38,8 +39,9 @@ export function LoginForm() {
                     name="email"
                     render={({ field }) => (
                         <FormItem>
+                            <FormLabel>Email</FormLabel>
                             <FormControl>
-                                <Input placeholder="email" {...field} />
+                                <Input placeholder="email" type="email" {...field} />
                             </FormControl>
                             <FormMessage />
                         </FormItem>
@@ -50,8 +52,9 @@ export function LoginForm() {
                     name="password"
                     render={({ field }) => (
                         <FormItem>
+                            <FormLabel>Password</FormLabel>
                             <FormControl>
-                                <Input placeholder="password" {...field} />
+                                <Input placeholder="password" type="password" {...field} />
                             </FormControl>
                             <FormMessage />
                         </FormItem>
